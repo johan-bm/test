@@ -300,10 +300,6 @@ Los datos de ejemplo permiten ejecutar estas pruebas sin capturar nada previamen
 | Imágenes `postgres:15`, `nginx:stable-alpine`, `eclipse-temurin:21-jre-jammy`, `maven:3.9-eclipse-temurin-21` | Bases de los contenedores | Según cada imagen |
 | Acciones de GitHub: `checkout`, `setup-java`, `upload-artifact`, `setup-buildx`, `login`, `build-push` | Pipeline | MIT |
 
-### 11.2 Herramientas de inteligencia artificial
-
-Se utilizó **Claude (Anthropic)** como asistente durante el desarrollo: apoyo en la estructura del `Dockerfile` y de `compose.yaml`, en los scripts de instalación, en la redacción de la documentación y los diagramas, y en la revisión de errores (por ejemplo, la redirección del proxy). El autor revisó el código y los documentos generados, y es capaz de explicarlos y justificarlos. Los patrones de diseño, el modelo y los servicios de la aplicación se desarrollaron en la etapa de Ingeniería de Software.
-
 ## 12. Referencias
 
 - Grubor, S. (2017). *Deployment with Docker*. Packt Publishing.
